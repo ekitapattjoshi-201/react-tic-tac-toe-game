@@ -1,16 +1,72 @@
-# React + Vite
+# React Tic-Tac-Toe Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple Tic-Tac-Toe game built using React.
+This project demonstrates React state management, event handling, and basic game logic.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Two-player game (X and O)
+* Winner detection
+* Draw detection
+* Prevents moves after the game ends
+* Restart game functionality
+* Interactive UI
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* JavaScript
+* Vite
+* CSS
 
-## Expanding the ESLint configuration
+## How to Run the Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository
+
+```
+git clone https://github.com/ekitapattjoshi-201/react-tic-tac-toe-game.git
+```
+
+2. Navigate to the project folder
+
+```
+cd react-tic-tac-toe-game
+```
+
+3. Install dependencies
+
+```
+npm install
+```
+
+4. Start the development server
+
+```
+npm run dev
+```
+
+5. Open the application in your browser
+
+```
+http://localhost:5173
+```
+
+## Project Structure
+
+```
+src
+ ├── App.jsx
+ ├── App.css
+ ├── main.jsx
+```
+
+## Future Improvements
+
+* Highlight winning cells
+* Add player score tracking
+* Improve UI styling
+* Convert to reusable React components
+
+## Author
+
+Ekita Pattjoshi
